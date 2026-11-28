@@ -9,6 +9,7 @@ const app = express();
 // Middlewares
 const allowedOrigins = [
   'http://localhost:3000',
+  'https://frontend-marketplace-iota.vercel.app',
 ];
 
 app.use(cors({
